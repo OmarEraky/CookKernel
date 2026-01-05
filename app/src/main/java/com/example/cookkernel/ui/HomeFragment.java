@@ -1,7 +1,5 @@
 package com.example.cookkernel.ui;
 
-// Author: Omar Mohamed
-
 import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -14,6 +12,9 @@ import androidx.navigation.NavController;
 import androidx.navigation.Navigation;
 import com.example.cookkernel.R;
 
+ /**
+ * @author Omar Mohamed
+ */
 public class HomeFragment extends Fragment {
 
     @Nullable

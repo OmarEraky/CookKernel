@@ -1,5 +1,8 @@
 package com.example.cookkernel.util;
 
+/**
+ * @author Munther Moufeed
+ */
 public class InputValidator {
     public static boolean isValidIngredient(String input) {
         if (input == null)

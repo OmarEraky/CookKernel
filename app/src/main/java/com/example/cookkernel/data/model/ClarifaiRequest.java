@@ -3,6 +3,9 @@ package com.example.cookkernel.data.model;
 import com.google.gson.annotations.SerializedName;
 import java.util.List;
 
+ /**
+ * @author Munther Moufeed
+ */
 public class ClarifaiRequest {
     @SerializedName("inputs")
     private List<Input> inputs;

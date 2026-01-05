@@ -4,6 +4,9 @@ import androidx.room.Entity;
 import androidx.room.PrimaryKey;
 
 @Entity(tableName = "recipes")
+ /**
+ * @author Munther Moufeed
+ */
 public class RecipeEntity {
     @PrimaryKey
     public int id;

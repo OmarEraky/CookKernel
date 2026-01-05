@@ -1,7 +1,5 @@
 package com.example.cookkernel.ui;
 
-// Author: Munther Moufeed
-
 import android.os.Bundle;
 import android.text.Html;
 import android.view.LayoutInflater;
@@ -33,6 +31,9 @@ import retrofit2.Call;
 import retrofit2.Callback;
 import retrofit2.Response;
 
+ /**
+ * @author Omar Mohamed
+ */
 public class RecipeDetailFragment extends Fragment {
 
     private int recipeId;

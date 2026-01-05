@@ -3,6 +3,9 @@ package com.example.cookkernel;
 import androidx.appcompat.app.AppCompatActivity;
 import android.os.Bundle;
 
+ /**
+ * @author Omar Mohamed
+ */
 public class MainActivity extends AppCompatActivity {
 
     @Override

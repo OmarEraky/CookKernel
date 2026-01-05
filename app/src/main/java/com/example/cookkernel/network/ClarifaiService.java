@@ -8,6 +8,9 @@ import retrofit2.http.Header;
 import retrofit2.http.Headers;
 import retrofit2.http.POST;
 
+ /**
+ * @author Munther Moufeed
+ */
 public interface ClarifaiService {
     // Model ID: bd367be194cf45149e75f01d59f77ba7 (Food Item Recognition)
     // Version ID: dfebc169854e429086aceb8368662641 (Required for App Key access)

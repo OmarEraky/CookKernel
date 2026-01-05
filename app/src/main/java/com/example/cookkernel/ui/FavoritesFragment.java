@@ -1,7 +1,5 @@
 package com.example.cookkernel.ui;
 
-// Author: Munther Moufeed
-
 import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -23,6 +21,9 @@ import java.util.List;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
+ /**
+ * @author Omar Mohamed
+ */
 public class FavoritesFragment extends Fragment {
 
     private RecyclerView recyclerView;

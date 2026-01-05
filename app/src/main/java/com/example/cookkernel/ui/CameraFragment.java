@@ -1,7 +1,5 @@
 package com.example.cookkernel.ui;
 
-// Author: Omar Mohamed
-
 import android.Manifest;
 import android.content.pm.PackageManager;
 import android.os.Bundle;
@@ -35,6 +33,9 @@ import java.util.concurrent.ExecutionException;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
+ /**
+ * @author Omar Mohamed
+ */
 public class CameraFragment extends Fragment {
 
     private PreviewView viewFinder;

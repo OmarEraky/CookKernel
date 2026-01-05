@@ -3,6 +3,9 @@ package com.example.cookkernel.data.model;
 import com.example.cookkernel.data.RecipeEntity;
 import com.google.gson.annotations.SerializedName;
 
+ /**
+ * @author Munther Moufeed
+ */
 public class Recipe {
     @SerializedName("id")
     public int id;

@@ -8,6 +8,9 @@ import androidx.room.Query;
 import java.util.List;
 
 @Dao
+ /**
+ * @author Munther Moufeed
+ */
 public interface RecipeDao {
     @Query("SELECT * FROM recipes")
     List<RecipeEntity> getAll();

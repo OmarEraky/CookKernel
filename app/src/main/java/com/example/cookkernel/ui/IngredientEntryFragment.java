@@ -18,6 +18,9 @@ import com.google.android.material.chip.ChipGroup;
 import java.util.ArrayList;
 import java.util.List;
 
+ /**
+ * @author Omar Mohamed
+ */
 public class IngredientEntryFragment extends Fragment {
 
     private ChipGroup chipGroup;

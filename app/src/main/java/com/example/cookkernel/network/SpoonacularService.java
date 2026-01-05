@@ -8,6 +8,9 @@ import retrofit2.http.GET;
 import retrofit2.http.Path;
 import retrofit2.http.Query;
 
+ /**
+ * @author Munther Moufeed
+ */
 public interface SpoonacularService {
 
         @GET("recipes/findByIngredients")

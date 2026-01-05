@@ -3,6 +3,9 @@ package com.example.cookkernel.network;
 import retrofit2.Retrofit;
 import retrofit2.converter.gson.GsonConverterFactory;
 
+ /**
+ * @author Munther Moufeed
+ */
 public class ApiClient {
     private static final String BASE_URL = "https://api.spoonacular.com/";
     // Keeping key here for simplicity as requested, usually usually in BuildConfig

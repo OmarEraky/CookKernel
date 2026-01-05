@@ -2,6 +2,9 @@ package com.example.cookkernel.data.model;
 
 import com.google.gson.annotations.SerializedName;
 
+ /**
+ * @author Munther Moufeed
+ */
 public class ImageClassificationResponse {
     @SerializedName("category")
     private String category;

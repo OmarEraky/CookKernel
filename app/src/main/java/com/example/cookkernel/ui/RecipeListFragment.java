@@ -1,7 +1,5 @@
 package com.example.cookkernel.ui;
 
-// Author: Munther Moufeed
-
 import android.os.Bundle;
 import android.util.Log;
 import android.view.LayoutInflater;
@@ -24,6 +22,9 @@ import retrofit2.Call;
 import retrofit2.Callback;
 import retrofit2.Response;
 
+ /**
+ * @author Omar Mohamed
+ */
 public class RecipeListFragment extends Fragment {
 
     private RecyclerView recyclerView;

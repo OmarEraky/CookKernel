@@ -13,6 +13,9 @@ import com.example.cookkernel.R;
 import com.example.cookkernel.data.model.Recipe;
 import java.util.List;
 
+ /**
+ * @author Omar Mohamed
+ */
 public class RecipeAdapter extends RecyclerView.Adapter<RecipeAdapter.RecipeViewHolder> {
 
     private List<Recipe> recipes;
